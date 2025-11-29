@@ -1,0 +1,221 @@
+﻿:root{
+    --primary: #01215a;
+}
+
+.top-bar {
+    padding-top: 1rem; /* üstten bir boşluk*/
+    padding-bottom: 1rem; /*alttan bir boşluk */
+}
+
+.btn-light{
+    background-color: #fff;
+    border-color: #dee2e6;
+    color: #212529;
+}
+
+.bg-primary, .btn-primary{
+    background-color: var(--primary) !important;
+}
+
+.navbar-brand{
+    color: var(--primary);
+}
+
+.btn-light i{
+    color: var(--primary);
+}
+
+.slider-wrapper {
+    display: flex;
+    justify-content: center;
+}
+
+    .slider-wrapper .carousel {
+        max-width: 1000px;
+        width: 100%;
+    }
+
+/* Initially hide the alert */
+.control {
+    display: none;
+}
+
+/* When the alert is active (triggered by alertpop) */
+.control-active {
+    display: block;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5); /* Semi-transparent background */
+    z-index: 9999;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Style the popup content */
+.contol-pop {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 400px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.control-row {
+    margin: 10px 0;
+    display: flex;
+    justify-content: space-between;
+}
+
+.sepetpopbtn {
+    padding: 10px 20px;
+    cursor: pointer;
+    text-align: center;
+}
+
+.web-border {
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.web-hover:hover {
+    background-color: #f0f0f0;
+}
+
+/* Blocker to dim the background when the alert is visible */
+.loginblocker {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.6);
+    z-index: -1;
+}
+
+.img wrap{
+    position: relative;
+    padding: 1rem;
+}
+
+.img-wrap .badge{
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    right:10px;
+}
+
+.info-wrap{
+    padding: 1rem 1.2rem;
+}
+
+.info-wrap .title{
+    display: block;
+    text-decoration: none;
+    color:#51585e;
+}
+
+.price-wrap .price-discount{
+    font-size: 1.2em;
+}
+
+footer {
+    background-color: #1E3A8A;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    position: relative; 
+    margin-top: 50px;
+    z-index: 100;
+    width: 100%;
+    bottom: 0;
+}
+
+body {
+    padding-bottom: 100px;
+}
+
+footer .container {
+    max-width: 100%;
+    padding: 0 15px;
+}
+
+footer .col-md-6, footer .col-12 {
+    margin-bottom: 0;
+}
+
+footer .d-flex {
+    justify-content: flex-start;
+}
+
+footer .btn-icon {
+    margin: 0 5px;
+}
+
+footer .text-white {
+    color: white;
+}
+
+footer .col-md-6, footer .col-12 {
+    text-align: center;
+}
+
+@media (max-width: 768px) {
+    footer .col-md-6 {
+        margin-bottom: 15px;
+    }
+
+    footer .col-12 {
+        margin-top: 10px;
+    }
+}
+
+/*.product-description {
+    display: -webkit-box;
+    -webkit-line-clamp: 3;*/ /* 3 satırdan fazla metni göstermek istemediğimiz için */
+    /*-webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}*/
+
+/* Ürün listesinde açıklamayı 3 satırla sınırlıyoruz */
+.product-description {
+    display: -webkit-box;
+    -webkit-line-clamp: 3; /* 3 satırla sınırlanacak */
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* Detay sayfasında açıklamayı tamamen gösteriyoruz */
+.detayli-product-description {
+    display: block; /* Açıklamayı tamamen göster */
+    -webkit-line-clamp: none; /* Satır sınırlaması kaldır */
+    -webkit-box-orient: unset;
+    overflow: unset;
+    text-overflow: unset;
+}
+
+
+/* .gallery-wrap ve .img-wrap için flexbox düzeni ekliyoruz */
+.gallery-wrap .img-wrap {
+    display: flex; /* Flexbox kullanımı */
+    justify-content: flex-start; /* Görseli sola hizala */
+    width: 100%;
+    max-width: 400px; /* Görselin boyutunu sınırlıyoruz */
+    margin-bottom: 1rem;
+}
+
+/* Görsel boyutlandırma */
+img {
+    width: 100%; /* Görselin genişliğini kapsayıcıya göre ayarlıyoruz */
+    height: auto; /* Yüksekliği orantılı tutuyoruz */
+}
+
+/* Yıldızlı derecelendirme için */
+.checked {
+    color: orange;
+}
+
